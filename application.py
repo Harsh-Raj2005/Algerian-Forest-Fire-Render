@@ -1,8 +1,8 @@
 import pickle
 from flask import Flask,request,jsonify,render_template
 import numpy as np
-import pandas as pd
-from sklearn.preprocessing import StandardScaler
+# import pandas as pd
+# from sklearn.preprocessing import StandardScaler
 
 application =Flask(__name__)
 app=application
@@ -51,4 +51,4 @@ def predict_datapoint():
         return render_template('home.html')
 
 if __name__ == '__main__':
-    app.run(host="0.0.0.0")
+    app.run(host="0.0.0.0", port=5000)
