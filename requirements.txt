@@ -1,8 +1,5 @@
 flask
 numpy
 pandas
-matplotlib
-seaborn
 scikit-learn
 gunicorn
-ipykernel
